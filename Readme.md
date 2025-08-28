@@ -1,4 +1,4 @@
-# QuizMe Backend (Express + TypeScript + Sequelize + PostgreSQL)
+# Quiz App Backend (Express + TypeScript + Sequelize + PostgreSQL)
 
 API for a quiz application. Built with **Express 5**, **TypeScript**, **PostgreSQL**, **Sequelize v7**, **Umzug**, **JWT**, **Joi**, **Winston**, and **Morgan**.
 
